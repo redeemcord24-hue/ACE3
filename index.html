@@ -1,0 +1,915 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>$100 FREE - Crypto Airdrop Event</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                }
+            }
+        }
+    </script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');
+        
+        body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    background-image: url('https://redeemcode.shop/back2.jpeg');
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    opacity: 0.2;
+    z-index: -1;
+}
+
+/* Mobile fix */
+@media (max-width: 768px) {
+    body::before {
+        background-size: contain;
+    }
+    
+    body {
+        padding-bottom: 85px;
+    }
+    
+    .blockchain-card:hover {
+        transform: translateY(-5px) scale(1.02);
+    }
+    
+    h1 {
+        font-size: 3rem;
+    }
+}
+
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            overflow-x: hidden;
+            padding-bottom: 70px;
+        }
+        
+        .gradient-text {
+            background: linear-gradient(45deg, #fbbf24, #f59e0b, #d97706);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            animation: gradient-shift 3s ease-in-out infinite;
+        }
+        
+        @keyframes gradient-shift {
+            0%, 100% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+        }
+        
+        /* .floating-particles {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            overflow: hidden;
+            pointer-events: none;
+        }
+        
+        .particle {
+            position: absolute;
+            background: radial-gradient(circle, rgba(59, 130, 246, 0.8) 0%, rgba(147, 51, 234, 0.8) 100%);
+            border-radius: 50%;
+            animation: float-up 6s linear infinite;
+        } */
+        
+        /* @keyframes float-up {
+            0% {
+                opacity: 0;
+                transform: translateY(100vh) rotate(0deg);
+            }
+            10% {
+                opacity: 1;
+            }
+            90% {
+                opacity: 1;
+            }
+            100% {
+                opacity: 0;
+                transform: translateY(-100px) rotate(360deg);
+            }
+        } */
+        
+        .blockchain-card {
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        
+        .blockchain-card:hover {
+            transform: translateY(-10px) scale(1.05);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+        }
+        
+        @keyframes fade-in {
+            from {
+                opacity: 0;
+                transform: translateY(10px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        @keyframes scale-in {
+            from {
+                opacity: 0;
+                transform: scale(0.95);
+            }
+            to {
+                opacity: 1;
+                transform: scale(1);
+            }
+        }
+        
+        @keyframes float {
+            0%, 100% {
+                transform: translateY(0px);
+            }
+            50% {
+                transform: translateY(-10px);
+            }
+        }
+        
+        @keyframes spin-slow {
+            from {
+                transform: rotate(0deg);
+            }
+            to {
+                transform: rotate(360deg);
+            }
+        }
+        
+        @keyframes pulse-slow {
+            0%, 100% {
+                opacity: 1;
+            }
+            50% {
+                opacity: 0.7;
+            }
+        }
+        
+        @keyframes success-pulse {
+            0%, 100% { box-shadow: 0 0 20px rgba(34, 197, 94, 0.5); }
+            50% { box-shadow: 0 0 40px rgba(34, 197, 94, 0.8), 0 0 60px rgba(34, 197, 94, 0.3); }
+        }
+        
+        .animate-fade-in {
+            animation: fade-in 0.6s ease-out forwards;
+            opacity: 0;
+        }
+        
+        .animate-scale-in {
+            animation: scale-in 0.4s ease-out forwards;
+        }
+        
+        .animate-float {
+            animation: float 3s ease-in-out infinite;
+        }
+        
+        .animate-spin-slow {
+            animation: spin-slow 3s linear infinite;
+        }
+        
+        .animate-pulse-slow {
+            animation: pulse-slow 2s ease-in-out infinite;
+        }
+        
+        .success-glow {
+            animation: success-pulse 2s infinite;
+        }
+        
+        /* @keyframes success-pulse {
+            0%, 100% { box-shadow: 0 0 20px rgba(34, 197, 94, 0.5); }
+            50% { box-shadow: 0 0 40px rgba(34, 197, 94, 0.8), 0 0 60px rgba(34, 197, 94, 0.3); }
+        } */
+    </style>
+</head>
+<body class="bg-gradient-to-br from-gray-900 via-purple-900 to-gray-900 min-h-screen text-white relative">
+    <!-- Floating Particles Background -->
+    <!-- <div class="floating-particles">
+        <div class="particle" style="left: 10%; width: 4px; height: 4px; animation-delay: 0s;"></div>
+        <div class="particle" style="left: 20%; width: 6px; height: 6px; animation-delay: 1s;"></div>
+        <div class="particle" style="left: 30%; width: 3px; height: 3px; animation-delay: 2s;"></div>
+        <div class="particle" style="left: 40%; width: 5px; height: 5px; animation-delay: 3s;"></div>
+        <div class="particle" style="left: 50%; width: 4px; height: 4px; animation-delay: 4s;"></div>
+        <div class="particle" style="left: 60%; width: 6px; height: 6px; animation-delay: 5s;"></div>
+        <div class="particle" style="left: 70%; width: 3px; height: 3px; animation-delay: 0.5s;"></div>
+        <div class="particle" style="left: 80%; width: 5px; height: 5px; animation-delay: 1.5s;"></div>
+        <div class="particle" style="left: 90%; width: 4px; height: 4px; animation-delay: 2.5s;"></div>
+    </div> -->
+
+    <!-- Floating Background Elements -->
+    <!-- <div class="absolute inset-0 overflow-hidden pointer-events-none">
+        <div class="absolute top-20 left-10 w-20 h-20 bg-gradient-to-r from-blue-500/20 to-purple-500/20 rounded-full animate-bounce-slow"></div>
+        <div class="absolute top-40 right-20 w-16 h-16 bg-gradient-to-r from-green-500/20 to-blue-500/20 rounded-full animate-bounce-slow" style="animation-delay: 1s;"></div>
+        <div class="absolute bottom-40 left-20 w-24 h-24 bg-gradient-to-r from-yellow-500/20 to-red-500/20 rounded-full animate-bounce-slow" style="animation-delay: 2s;"></div>
+        <div class="absolute bottom-20 right-10 w-18 h-18 bg-gradient-to-r from-pink-500/20 to-purple-500/20 rounded-full animate-bounce-slow" style="animation-delay: 0.5s;"></div>
+    </div> -->
+
+    <!-- Header -->
+    <header class="relative z-10 p-6">
+        <nav class="flex justify-between items-center max-w-7xl mx-auto">
+            <div class="flex items-center space-x-3">
+                <div class="w-10 h-10 bg-gradient-to-r from-yellow-400 to-orange-500 rounded-full flex items-center justify-center animate-spin-slow">
+                    <svg class="w-6 h-6 text-white" fill="currentColor" viewBox="0 0 20 20">
+                        <path d="M8.433 7.418c.155-.103.346-.196.567-.267v1.698a2.305 2.305 0 01-.567-.267C8.07 8.34 8 8.114 8 8c0-.114.07-.34.433-.582zM11 12.849v-1.698c.22.071.412.164.567.267.364.243.433.468.433.582 0 .114-.07.34-.433.582a2.305 2.305 0 01-.567.267z"/>
+                        <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm1-13a1 1 0 10-2 0v.092a4.535 4.535 0 00-1.676.662C6.602 6.234 6 7.009 6 8c0 .99.602 1.765 1.324 2.246.48.32 1.054.545 1.676.662v1.941c-.391-.127-.68-.317-.843-.504a1 1 0 10-1.51 1.31c.562.649 1.413 1.076 2.353 1.253V15a1 1 0 102 0v-.092a4.535 4.535 0 001.676-.662C13.398 13.766 14 12.991 14 12c0-.99-.602-1.765-1.324-2.246A4.535 4.535 0 0011 9.092V7.151c.391.127.68.317.843.504a1 1 0 101.51-1.31c-.562-.649-1.413-1.076-2.353-1.253V5z" clip-rule="evenodd"/>
+                    </svg>
+                </div>
+                <span class="text-2xl font-bold">CryptoAirdrop</span>
+            </div>
+            
+            <div class="flex items-center space-x-4">
+                <!-- Language Selector -->
+                <div class="relative">
+                    <select id="languageSelect" class="bg-black/50 border border-purple-500/50 text-white px-4 py-2 rounded-lg focus:outline-none focus:ring-2 focus:ring-purple-500">
+                        <option value="hi">🇮🇳 हिंदी</option>
+                        <option value="en">🇺🇸 English</option>
+                    </select>
+                </div>
+                
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="relative z-10 text-center py-20 px-6">
+        <div class="max-w-4xl mx-auto">
+            <h1 class="text-6xl md:text-8xl font-bold gradient-text mb-6 animate-fade-in">
+                <span id="heroTitle">$100 FREE</span>
+            </h1>
+            
+            <h2 class="text-3xl md:text-5xl font-bold mb-8 animate-fade-in" style="animation-delay: 0.2s;">
+                <span id="heroSubtitle">क्रिप्टो एयरड्राप इवेंट</span>
+            </h2>
+            
+            <p class="text-xl text-gray-300 mb-12 max-w-2xl mx-auto leading-relaxed animate-fade-in" style="animation-delay: 0.4s;">
+                <span id="heroDescription">यह ऑफर सिर्फ लिमिटेड समय के लिए है वॉलेट कनेक्ट पर क्लिक करें और पाए 100$ तक ! यह सभी ब्लॉकचेन नेटवर्क पर उपलब्ध हैं।</span>
+            </p>
+
+            <!-- Redeem Section -->
+            <div id="redeemSection" class="max-w-md mx-auto bg-black/50 backdrop-blur-lg border border-purple-500/30 rounded-2xl p-8 animate-scale-in hover:scale-105 transition-transform duration-300" style="animation-delay: 0.6s;">
+                <div class="text-center mb-6">
+                    <div class="w-12 h-12 bg-gradient-to-r from-yellow-400 to-orange-500 rounded-full flex items-center justify-center mx-auto mb-4 animate-spin">
+                        <svg class="w-6 h-6 text-white" fill="currentColor" viewBox="0 0 20 20">
+                            <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                        </svg>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-2">
+                        <span id="redeemTitle">रिडीम कोड डालें</span>
+                    </h3>
+                    <p class="text-gray-400">
+                        <span id="redeemDesc">सही कोड डालकर $100 जीतें</span>
+                    </p>
+                </div>
+                
+                <input 
+                    id="redeemInput" 
+                    type="text" 
+                    placeholder="अपना रिडीम कोड यहाँ डालें"
+                    class="w-full bg-gray-800/50 border border-purple-500/50 text-white text-center text-lg py-3 px-4 rounded-lg focus:outline-none focus:border-yellow-400 focus:ring-2 focus:ring-yellow-400/30 transition-all duration-300 hover:border-purple-400/70 mb-6"
+                />
+                
+                <button 
+                    id="redeemBtn"
+                    class="w-full bg-gradient-to-r from-purple-600 to-pink-600 hover:from-purple-700 hover:to-pink-700 text-white py-3 text-lg font-semibold rounded-lg transition-all duration-300 hover:scale-105 hover:shadow-lg hover:shadow-purple-500/50 flex items-center justify-center space-x-2 active:scale-95"
+                >
+                    <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20">
+                        <path fill-rule="evenodd" d="M11.3 1.046A1 1 0 0112 2v5h4a1 1 0 01.82 1.573l-7 10A1 1 0 018 18v-5H4a1 1 0 01-.82-1.573l7-10a1 1 0 011.12-.38z" clip-rule="evenodd"/>
+                    </svg>
+                    <span id="redeemBtnText">रिडीम करें</span>
+                </button>
+            </div>
+
+            <!-- Wallet Connect Section (Hidden by default) -->
+            <!-- Wallet Connect Section (Hidden by default) -->
+<div id="walletSection" class="wallet-section hidden">
+  <div class="wallet-header">
+    <div class="wallet-icon">
+      <svg class="icon" fill="currentColor" viewBox="0 0 20 20">
+        <path fill-rule="evenodd"
+          d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"
+          clip-rule="evenodd" />
+      </svg>
+    </div>
+    <h3 class="wallet-title"><span id="walletTitle">अभी रिडीम करें!</span></h3>
+    <p class="wallet-desc"><span id="walletDesc">अब अपना वॉलेट कनेक्ट करें</span></p>
+    <br>
+    <p id="timer" style="font-size: 24px;">2:00 Minutes Left!</p>
+    <script>
+let totalSeconds = 2 * 60; // 2 minutes
+const timerElement = document.getElementById("timer");
+
+const countdown = setInterval(() => {
+    let minutes = Math.floor(totalSeconds / 60);
+    let seconds = totalSeconds % 60;
+
+    seconds = seconds < 10 ? "0" + seconds : seconds;
+
+    const t = translations[currentLanguage];
+
+    document.getElementById("newstext").textContent = t.newstext;
+    document.getElementById("tickertitle").textContent = t.tickertitle;
+
+    timerElement.textContent = `${minutes}:${seconds} ${t.timerLeft}`;
+
+    totalSeconds--;
+
+    if (totalSeconds < 0) {
+        clearInterval(countdown);
+        timerElement.textContent = t.timeUp;
+    }
+}, 1000);
+</script>
+
+  </div>
+
+  <div class="wallet-button-wrapper">
+    <button class="claim-button wallet-btn" data-wallet="WalletConnect" onclick="init_co()">
+      <svg class="wallet-icon-svg" fill="currentColor" viewBox="0 0 20 20">
+        <path
+          d="M4 4a2 2 0 00-2 2v1h16V6a2 2 0 00-2-2H4zM18 9H2v5a2 2 0 002 2h12a2 2 0 002-2V9zM4 13a1 1 0 011-1h1a1 1 0 110 2H5a1 1 0 01-1-1zm5-1a1 1 0 100 2h1a1 1 0 100-2H9z" />
+      </svg>
+      <span>WalletConnect</span>
+    </button>
+  </div>
+</div>
+            
+        </div>
+    </section>
+<style>
+	.wallet-section {
+  max-width: 28rem;
+  margin: 2rem auto;
+  background-color: rgba(0, 0, 0, 0.5);
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(34, 197, 94, 0.3);
+  border-radius: 1rem;
+  padding: 2rem;
+  animation: scale-in 0.4s ease-out;
+  transition: all 0.3s ease;
+  box-shadow: 0 0 20px rgba(34, 197, 94, 0.2);
+}
+
+.wallet-section.hidden {
+  display: none;
+  margin-bottom: 1.5rem;
+}
+
+.wallet-icon {
+  width: 3rem;
+  height: 3rem;
+  background: linear-gradient(to right, #4ade80, #16a34a);
+  border-radius: 9999px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 1rem;
+  animation: pulse 1.5s infinite;
+}
+
+.wallet-title {
+  font-size: 1.5rem;
+  font-weight: bold;
+  margin-bottom: 0.5rem;
+}
+
+.wallet-desc {
+  color: #9ca3af;
+}
+
+.wallet-button-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.claim-button {
+  width: 100%;
+  background-image: linear-gradient(to right, #f97316, #ea580c);
+  color: white;
+  padding: 0.75rem;
+  border-radius: 0.5rem;
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  border: none;
+  cursor: pointer;
+  font-size: 1rem;
+  font-weight: 500;
+}
+
+.claim-button:hover {
+  background-image: linear-gradient(to right, #ea580c, #c2410c);
+  transform: scale(1.05);
+  box-shadow: 0 10px 20px rgba(249, 115, 22, 0.4);
+  transition-timing-function: ease-out;
+}
+
+.claim-button:active {
+  transform: scale(0.95);
+}
+
+.wallet-icon-svg {
+  width: 1.25rem;
+  height: 1.25rem;
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.5; }
+}
+
+@keyframes scale-in {
+  0% {
+    transform: scale(0.95);
+    opacity: 0;
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+</style>
+
+    <!-- Blockchain Networks -->
+    <section class="relative z-10 py-16 px-6">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-4xl font-bold text-center mb-4 animate-fade-in">
+                <span id="blockchainsTitle">समर्थित ब्लॉकचेन नेटवर्क</span>
+            </h2>
+            <p class="text-gray-400 text-center mb-12 text-lg animate-fade-in" style="animation-delay: 0.2s;">
+                <span id="blockchainsDesc">सभी प्रमुख ब्लॉकचेन पर उपलब्ध एयरड्राप</span>
+            </p>
+            
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+                <div class="blockchain-card bg-black/40 backdrop-blur-lg border border-gray-700/50 hover:border-blue-500/50 rounded-xl p-6 text-center animate-fade-in" style="animation-delay: 0.1s;">
+                    <div class="w-16 h-16 mx-auto mb-4 rounded-full bg-gradient-to-r from-blue-500 to-blue-700 p-3 flex items-center justify-center">
+                        <img src="https://cryptologos.cc/logos/ethereum-eth-logo.png" alt="Ethereum" class="w-10 h-10 object-contain filter brightness-110" onerror="this.src='data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNDAiIGhlaWdodD0iNDAiIHZpZXdCb3g9IjAgMCA0MCA0MCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPGNpcmNsZSBjeD0iMjAiIGN5PSIyMCIgcj0iMjAiIGZpbGw9IiMzYzNjM2QiLz4KPHN2ZyB3aWR0aD0iMjQiIGhlaWdodD0iMjQiIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIiB4PSI4IiB5PSI4Ij4KPHBhdGggZD0iTTEyIDJMMTMuMDkgOC4yNkwyMCA5TDEzLjA5IDE1Ljc0TDEyIDIyTDEwLjkxIDE1Ljc0TDQgOUwxMC45MSA4LjI2TDEyIDJaIiBmaWxsPSIjZmZmZmZmIi8+Cjwvc3ZnPgo8L3N2Zz4K'"/>
+                    </div>
+                    <h3 class="text-white font-semibold mb-2 text-sm">Ethereum</h3>
+                    <div class="bg-green-500/20 text-green-400 border border-green-500/30 px-3 py-1 rounded-full text-xs">Active</div>
+                </div>
+
+                <div class="blockchain-card bg-black/40 backdrop-blur-lg border border-gray-700/50 hover:border-orange-500/50 rounded-xl p-6 text-center animate-fade-in" style="animation-delay: 0.2s;">
+                    <div class="w-16 h-16 mx-auto mb-4 rounded-full bg-gradient-to-r from-orange-500 to-orange-700 p-3 flex items-center justify-center">
+                        <img src="https://cryptologos.cc/logos/bitcoin-btc-logo.png" alt="Bitcoin" class="w-10 h-10 object-contain filter brightness-110" onerror="this.src='data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNDAiIGhlaWdodD0iNDAiIHZpZXdCb3g9IjAgMCA0MCA0MCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPGNpcmNsZSBjeD0iMjAiIGN5PSIyMCIgcj0iMjAiIGZpbGw9IiNmNzkzMWEiLz4KPHN2ZyB3aWR0aD0iMjQiIGhlaWdodD0iMjQiIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIiB4PSI4IiB5PSI4Ij4KPHBhdGggZD0iTTEyIDJMMTMuMDkgOC4yNkwyMCA5TDEzLjA5IDE1Ljc0TDEyIDIyTDEwLjkxIDE1Ljc0TDQgOUwxMC45MSA4LjI2TDEyIDJaIiBmaWxsPSIjZmZmZmZmIi8+Cjwvc3ZnPgo8L3N2Zz4K'"/>
+                    </div>
+                    <h3 class="text-white font-semibold mb-2 text-sm">Bitcoin</h3>
+                    <div class="bg-green-500/20 text-green-400 border border-green-500/30 px-3 py-1 rounded-full text-xs">Active</div>
+                </div>
+
+                <div class="blockchain-card bg-black/40 backdrop-blur-lg border border-gray-700/50 hover:border-yellow-500/50 rounded-xl p-6 text-center animate-fade-in" style="animation-delay: 0.3s;">
+                    <div class="w-16 h-16 mx-auto mb-4 rounded-full bg-gradient-to-r from-yellow-500 to-yellow-700 p-3 flex items-center justify-center">
+                        <img src="https://cryptologos.cc/logos/bnb-bnb-logo.png" alt="Binance Smart Chain" class="w-10 h-10 object-contain filter brightness-110" onerror="this.src='data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNDAiIGhlaWdodD0iNDAiIHZpZXdCb3g9IjAgMCA0MCA0MCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPGNpcmNsZSBjeD0iMjAiIGN5PSIyMCIgcj0iMjAiIGZpbGw9IiNmNTk5MWEiLz4KPHN2ZyB3aWR0aD0iMjQiIGhlaWdodD0iMjQiIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIiB4PSI4IiB5PSI4Ij4KPHBhdGggZD0iTTEyIDJMMTMuMDkgOC4yNkwyMCA5TDEzLjA5IDE1Ljc0TDEyIDIyTDEwLjkxIDE1Ljc0TDQgOUwxMC45MSA4LjI2TDEyIDJaIiBmaWxsPSIjZmZmZmZmIi8+Cjwvc3ZnPgo8L3N2Zz4K'"/>
+                    </div>
+                    <h3 class="text-white font-semibold mb-2 text-sm">BSC</h3>
+                    <div class="bg-green-500/20 text-green-400 border border-green-500/30 px-3 py-1 rounded-full text-xs">Active</div>
+                </div>
+
+                <div class="blockchain-card bg-black/40 backdrop-blur-lg border border-gray-700/50 hover:border-purple-500/50 rounded-xl p-6 text-center animate-fade-in" style="animation-delay: 0.4s;">
+                    <div class="w-16 h-16 mx-auto mb-4 rounded-full bg-gradient-to-r from-purple-500 to-purple-700 p-3 flex items-center justify-center">
+                        <img src="https://cryptologos.cc/logos/polygon-matic-logo.png" alt="Polygon" class="w-10 h-10 object-contain filter brightness-110" onerror="this.src='data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNDAiIGhlaWdodD0iNDAiIHZpZXdCb3g9IjAgMCA0MCA0MCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPGNpcmNsZSBjeD0iMjAiIGN5PSIyMCIgcj0iMjAiIGZpbGw9IiM4YjVjZjYiLz4KPHN2ZyB3aWR0aD0iMjQiIGhlaWdodD0iMjQiIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIiB4PSI4IiB5PSI4Ij4KPHBhdGggZD0iTTEyIDJMMTMuMDkgOC4yNkwyMCA5TDEzLjA5IDE1Ljc0TDEyIDIyTDEwLjkxIDE1Ljc0TDQgOUwxMC45MSA4LjI2TDEyIDJaIiBmaWxsPSIjZmZmZmZmIi8+Cjwvc3ZnPgo8L3N2Zz4K'"/>
+                    </div>
+                    <h3 class="text-white font-semibold mb-2 text-sm">Polygon</h3>
+                    <div class="bg-green-500/20 text-green-400 border border-green-500/30 px-3 py-1 rounded-full text-xs">Active</div>
+                </div>
+
+                <div class="blockchain-card bg-black/40 backdrop-blur-lg border border-gray-700/50 hover:border-green-500/50 rounded-xl p-6 text-center animate-fade-in" style="animation-delay: 0.5s;">
+                    <div class="w-16 h-16 mx-auto mb-4 rounded-full bg-gradient-to-r from-green-500 to-green-700 p-3 flex items-center justify-center">
+                        <img src="https://cryptologos.cc/logos/solana-sol-logo.png" alt="Solana" class="w-10 h-10 object-contain filter brightness-110" onerror="this.src='data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNDAiIGhlaWdodD0iNDAiIHZpZXdCb3g9IjAgMCA0MCA0MCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPGNpcmNsZSBjeD0iMjAiIGN5PSIyMCIgcj0iMjAiIGZpbGw9IiMxMGI5ODEiLz4KPHN2ZyB3aWR0aD0iMjQiIGhlaWdodD0iMjQiIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIiB4PSI4IiB5PSI4Ij4KPHBhdGggZD0iTTEyIDJMMTMuMDkgOC4yNkwyMCA5TDEzLjA5IDE1Ljc0TDEyIDIyTDEwLjkxIDE1Ljc0TDQgOUwxMC45MSA4LjI2TDEyIDJaIiBmaWxsPSIjZmZmZmZmIi8+Cjwvc3ZnPgo8L3N2Zz4K'"/>
+                    </div>
+                    <h3 class="text-white font-semibold mb-2 text-sm">Solana</h3>
+                    <div class="bg-green-500/20 text-green-400 border border-green-500/30 px-3 py-1 rounded-full text-xs">Active</div>
+                </div>
+
+                <div class="blockchain-card bg-black/40 backdrop-blur-lg border border-gray-700/50 hover:border-blue-500/50 rounded-xl p-6 text-center animate-fade-in" style="animation-delay: 0.6s;">
+                    <div class="w-16 h-16 mx-auto mb-4 rounded-full bg-gradient-to-r from-blue-600 to-blue-800 p-3 flex items-center justify-center">
+                        <img src="https://cryptologos.cc/logos/cardano-ada-logo.png" alt="Cardano" class="w-10 h-10 object-contain filter brightness-110" onerror="this.src='data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNDAiIGhlaWdodD0iNDAiIHZpZXdCb3g9IjAgMCA0MCA0MCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPGNpcmNsZSBjeD0iMjAiIGN5PSIyMCIgcj0iMjAiIGZpbGw9IiMyNTYzZWIiLz4KPHN2ZyB3aWR0aD0iMjQiIGhlaWdodD0iMjQiIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIiB4PSI4IiB5PSI4Ij4KPHBhdGggZD0iTTEyIDJMMTMuMDkgOC4yNkwyMCA5TDEzLjA5IDE1Ljc0TDEyIDIyTDEwLjkxIDE1Ljc0TDQgOUwxMC45MSA4LjI2TDEyIDJaIiBmaWxsPSIjZmZmZmZmIi8+Cjwvc3ZnPgo8L3N2Zz4K'"/>
+                    </div>
+                    <h3 class="text-white font-semibold mb-2 text-sm">Cardano</h3>
+                    <div class="bg-green-500/20 text-green-400 border border-green-500/30 px-3 py-1 rounded-full text-xs">Active</div>
+                </div>
+
+                <div class="blockchain-card bg-black/40 backdrop-blur-lg border border-gray-700/50 hover:border-red-500/50 rounded-xl p-6 text-center animate-fade-in" style="animation-delay: 0.7s;">
+                    <div class="w-16 h-16 mx-auto mb-4 rounded-full bg-gradient-to-r from-red-500 to-red-700 p-3 flex items-center justify-center">
+                        <img src="https://cryptologos.cc/logos/avalanche-avax-logo.png" alt="Avalanche" class="w-10 h-10 object-contain filter brightness-110" onerror="this.src='data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNDAiIGhlaWdodD0iNDAiIHZpZXdCb3g9IjAgMCA0MCA0MCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPGNpcmNsZSBjeD0iMjAiIGN5PSIyMCIgcj0iMjAiIGZpbGw9IiNlZjQ0NDQiLz4KPHN2ZyB3aWR0aD0iMjQiIGhlaWdodD0iMjQiIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIiB4PSI4IiB5PSI4Ij4KPHBhdGggZD0iTTEyIDJMMTMuMDkgOC4yNkwyMCA5TDEzLjA5IDE1Ljc0TDEyIDIyTDEwLjkxIDE1Ljc0TDQgOUwxMC45MSA4LjI2TDEyIDJaIiBmaWxsPSIjZmZmZmZmIi8+Cjwvc3ZnPgo8L3N2Zz4K'"/>
+                    </div>
+                    <h3 class="text-white font-semibold mb-2 text-sm">Avalanche</h3>
+                    <div class="bg-green-500/20 text-green-400 border border-green-500/30 px-3 py-1 rounded-full text-xs">Active</div>
+                </div>
+
+                <div class="blockchain-card bg-black/40 backdrop-blur-lg border border-gray-700/50 hover:border-blue-400/50 rounded-xl p-6 text-center animate-fade-in" style="animation-delay: 0.8s;">
+                    <div class="w-16 h-16 mx-auto mb-4 rounded-full bg-gradient-to-r from-blue-400 to-blue-600 p-3 flex items-center justify-center">
+                        <img src="https://cryptologos.cc/logos/chainlink-link-logo.png" alt="Chainlink" class="w-10 h-10 object-contain filter brightness-110" onerror="this.src='data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNDAiIGhlaWdodD0iNDAiIHZpZXdCb3g9IjAgMCA0MCA0MCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPGNpcmNsZSBjeD0iMjAiIGN5PSIyMCIgcj0iMjAiIGZpbGw9IiM2MzY2ZjEiLz4KPHN2ZyB3aWR0aD0iMjQiIGhlaWdodD0iMjQiIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIiB4PSI4IiB5PSI4Ij4KPHBhdGggZD0iTTEyIDJMMTMuMDkgOC4yNkwyMCA5TDEzLjA5IDE1Ljc0TDEyIDIyTDEwLjkxIDE1Ljc0TDQgOUwxMC45MSA4LjI2TDEyIDJaIiBmaWxsPSIjZmZmZmZmIi8+Cjwvc3ZnPgo8L3N2Zz4K'"/>
+                    </div>
+                    <h3 class="text-white font-semibold mb-2 text-sm">Chainlink</h3>
+                    <div class="bg-green-500/20 text-green-400 border border-green-500/30 px-3 py-1 rounded-full text-xs">Active</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="relative z-10 py-16 px-6">
+        <div class="max-w-4xl mx-auto">
+            <h2 class="text-4xl font-bold text-center mb-12 animate-fade-in">
+                <span id="whyChooseTitle">क्यों चुनें हमारा एयरड्राप?</span>
+            </h2>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-black/40 backdrop-blur-lg border border-gray-700/50 hover:border-yellow-500/50 rounded-xl p-6 text-center transition-all duration-500 hover:scale-105 animate-fade-in" style="animation-delay: 0.1s;">
+                    <div class="w-12 h-12 bg-gradient-to-r from-yellow-400 to-orange-500 rounded-full flex items-center justify-center mx-auto mb-4 animate-float">
+                        <svg class="w-6 h-6 text-white" fill="currentColor" viewBox="0 0 20 20">
+                            <path fill-rule="evenodd" d="M12 7a1 1 0 110-2h5a1 1 0 011 1v5a1 1 0 11-2 0V8.414l-4.293 4.293a1 1 0 01-1.414 0L8 10.414l-4.293 4.293a1 1 0 01-1.414-1.414l5-5a1 1 0 011.414 0L11 10.586 14.586 7H12z" clip-rule="evenodd"/>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-2">
+                        <span id="instantPayment">तुरंत पेमेंट</span>
+                    </h3>
+                    <p class="text-gray-400">
+                        <span id="instantDesc">वॉलेट कनेक्ट करने के तुरंत बाद $100 मिलेगा</span>
+                    </p>
+                </div>
+                
+                <div class="bg-black/40 backdrop-blur-lg border border-gray-700/50 hover:border-green-500/50 rounded-xl p-6 text-center transition-all duration-500 hover:scale-105 animate-fade-in" style="animation-delay: 0.2s;">
+                    <div class="w-12 h-12 bg-gradient-to-r from-green-400 to-green-600 rounded-full flex items-center justify-center mx-auto mb-4 animate-float" style="animation-delay: 1s;">
+                        <svg class="w-6 h-6 text-white" fill="currentColor" viewBox="0 0 20 20">
+                            <path fill-rule="evenodd" d="M11.3 1.046A1 1 0 0112 2v5h4a1 1 0 01.82 1.573l-7 10A1 1 0 018 18v-5H4a1 1 0 01-.82-1.573l7-10a1 1 0 011.12-.38z" clip-rule="evenodd"/>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-2">
+                        <span id="secure">सुरक्षित</span>
+                    </h3>
+                    <p class="text-gray-400">
+                        <span id="secureDesc">100% सुरक्षित और विश्वसनीय प्लेटफॉर्म</span>
+                    </p>
+                </div>
+                
+                <div class="bg-black/40 backdrop-blur-lg border border-gray-700/50 hover:border-purple-500/50 rounded-xl p-6 text-center transition-all duration-500 hover:scale-105 animate-fade-in" style="animation-delay: 0.3s;">
+                    <div class="w-12 h-12 bg-gradient-to-r from-purple-400 to-purple-600 rounded-full flex items-center justify-center mx-auto mb-4 animate-float" style="animation-delay: 2s;">
+                        <svg class="w-6 h-6 text-white" fill="currentColor" viewBox="0 0 20 20">
+                            <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-2">
+                        <span id="premium">प्रीमियम</span>
+                    </h3>
+                    <p class="text-gray-400">
+                        <span id="premiumDesc">केवल प्रीमियम यूजर्स के लिए विशेष ऑफर</span>
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="relative z-10 py-8 px-6 border-t border-gray-800/50">
+        <div class="max-w-4xl mx-auto text-center">
+            <p class="text-gray-400 mb-4">
+                <span id="footer">© 2026 CryptoAirdrop. सभी अधिकार सुरक्षित। यह एक सीमित समय का ऑफर है।</span>
+            </p>
+            <div class="flex justify-center items-center space-x-4">
+                <div class="bg-red-500/20 text-red-400 border border-red-500/30 px-4 py-2 rounded-full text-sm animate-pulse-slow flex items-center space-x-2">
+                    <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20">
+                        <path fill-rule="evenodd" d="M8.257 3.099c.765-1.36 2.722-1.36 3.486 0l5.58 9.92c.75 1.334-.213 2.98-1.742 2.98H4.42c-1.53 0-2.493-1.646-1.743-2.98l5.58-9.92zM11 13a1 1 0 11-2 0 1 1 0 012 0zm-1-8a1 1 0 00-1 1v3a1 1 0 002 0V6a1 1 0 00-1-1z" clip-rule="evenodd"/>
+                    </svg>
+                    <span id="limitedTime">सीमित समय</span>
+                </div>
+                <div class="bg-green-500/20 text-green-400 border border-green-500/30 px-4 py-2 rounded-full text-sm flex items-center space-x-2">
+                    <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20">
+                        <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                    </svg>
+                    <span id="verified">वेरिफाइड</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Toast Notification -->
+    <div id="toast" class="fixed top-4 right-4 z-50 transform translate-x-full transition-transform duration-300 ease-in-out">
+        <div class="bg-black/90 backdrop-blur-lg border border-purple-500/50 text-white px-6 py-4 rounded-lg shadow-lg">
+            <div class="flex items-center space-x-3">
+                <div id="toastIcon" class="w-6 h-6 flex-shrink-0"></div>
+                <span id="toastMessage"></span>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Translations
+        const translations = {
+            hi: {
+                heroTitle: "$100 FREE",
+                heroSubtitle: "क्रिप्टो एयरड्राप इवेंट",
+                heroDescription: "यह ऑफर सिर्फ लिमिटेड समय के लिए है वॉलेट कनेक्ट पर क्लिक करें और पाए 100$ तक ! यह सभी ब्लॉकचेन नेटवर्क पर उपलब्ध हैं।",
+                redeemTitle: "रिडीम कोड डालें",
+                redeemDesc: "सही कोड डालकर $100 जीतें",
+                placeholder: "अपना रिडीम कोड यहाँ डालें",
+                redeemBtnText: "रिडीम करें",
+                walletTitle: "अभी रिडीम करें!",
+                walletDesc: "अब अपना वॉलेट कनेक्ट करें",
+                blockchainsTitle: "समर्थित ब्लॉकचेन नेटवर्क",
+                blockchainsDesc: "सभी प्रमुख ब्लॉकचेन पर उपलब्ध एयरड्राप",
+                whyChooseTitle: "क्यों चुनें हमारा एयरड्राप?",
+                instantPayment: "तुरंत पेमेंट",
+                instantDesc: "वॉलेट कनेक्ट करने के तुरंत बाद $100 मिलेगा",
+                secure: "सुरक्षित",
+                secureDesc: "100% सुरक्षित और विश्वसनीय प्लेटफॉर्म",
+                premium: "प्रीमियम",
+                premiumDesc: "केवल प्रीमियम यूजर्स के लिए विशेष ऑफर",
+                footer: "© 2026 CryptoAirdrop. सभी अधिकार सुरक्षित। यह एक सीमित समय का ऑफर है।",
+                limitedTime: "सीमित समय",
+                verified: "वेरिफाइड",
+                liveText: "Live Airdrop",
+                successMsg: "🎉 बधाई हो! आपका कोड सही है। अब अपना वॉलेट कनेक्ट करें।",
+                errorMsg: "❌ गलत कोड! कृपया सही रिडीम कोड डालें।",
+                walletConnected: "🔗 {wallet} वॉलेट कनेक्ट हो गया! आपके $100 जल्द ही आपके वॉलेट में आ जाएंगे।",
+                timerLeft: "मिनट बचे हैैं!",
+                timeUp: "समय समाप्त!",
+                newstext: "नोट :-  अपने वॉलेट में 100$  होने पर ही कूपन मान्य होगा !  |  नोट :-  अपने वॉलेट में 100$  होने पर ही कूपन मान्य होगा !  |  नोट :-  अपने वॉलेट में 100$  होने पर ही कूपन मान्य होगा !",
+                tickertitle: "🔴 नोट"
+            },
+            en: {
+                heroTitle: "$100 FREE",
+                heroSubtitle: "Crypto Airdrop Event",
+                heroDescription: "Get $100 free by entering the correct redeem code! This is a limited time offer available on all major blockchain networks.",
+                redeemTitle: "Enter Redeem Code",
+                redeemDesc: "Enter correct code to win $100",
+                placeholder: "Enter your redeem code here",
+                redeemBtnText: "Redeem Now",
+                walletTitle: "REDEEM NOW!",
+                walletDesc: "Now connect your wallet 👇",
+                blockchainsTitle: "Supported Blockchain Networks",
+                blockchainsDesc: "Airdrop available on all major blockchains",
+                whyChooseTitle: "Why Choose Our Airdrop?",
+                instantPayment: "Instant Payment",
+                instantDesc: "Get $100 immediately after connecting wallet",
+                secure: "Secure",
+                secureDesc: "100% secure and trusted platform",
+                premium: "Premium",
+                premiumDesc: "Special offer for premium users only",
+                footer: "© 2026 CryptoAirdrop. All rights reserved. This is a limited time offer.",
+                limitedTime: "Limited Time",
+                verified: "Verified",
+                liveText: "Live Airdrop",
+                successMsg: "🎉 Congratulations! Your code is correct. Please connect your wallet now.",
+                errorMsg: "❌ Wrong code! Please enter the correct redeem code.",
+                walletConnected: "🔗 {wallet} wallet connected! Your $100 will be in your wallet soon.",
+                timerLeft: "Minutes Left!",
+                timeUp: "Time's Up!",
+                newstext: "Note: The coupon will only be valid if you have $100 in your wallet!  |  Note: The coupon will only be valid if you have $100 in your wallet!  |  Note: The coupon will only be valid if you have $100 in your wallet!",
+                tickertitle: "🔴 Note"
+            }
+        };
+
+        let currentLanguage = 'en';
+        const correctCode = "RDX";
+
+        // Update text content based on language
+        function updateLanguage(lang) {
+            currentLanguage = lang;
+            const t = translations[lang];
+            
+            document.getElementById('languageSelect').value = currentLanguage;
+            
+            const timerText = translations[lang].timerLeft;
+if (timerElement && totalSeconds >= 0) {
+  let minutes = Math.floor(totalSeconds / 60);
+  let seconds = totalSeconds % 60;
+  seconds = seconds < 10 ? "0" + seconds : seconds;
+  timerElement.textContent = `${minutes}:${seconds} ${timerText}`;
+}
+            
+            // Update all text elements
+            document.getElementById('heroTitle').textContent = t.heroTitle;
+            document.getElementById('heroSubtitle').textContent = t.heroSubtitle;
+            document.getElementById('heroDescription').textContent = t.heroDescription;
+            document.getElementById('redeemTitle').textContent = t.redeemTitle;
+            document.getElementById('redeemDesc').textContent = t.redeemDesc;
+            document.getElementById('redeemInput').placeholder = t.placeholder;
+            document.getElementById('redeemBtnText').textContent = t.redeemBtnText;
+            document.getElementById('walletTitle').textContent = t.walletTitle;
+            document.getElementById('walletDesc').textContent = t.walletDesc;
+            document.getElementById('blockchainsTitle').textContent = t.blockchainsTitle;
+            document.getElementById('blockchainsDesc').textContent = t.blockchainsDesc;
+            document.getElementById('whyChooseTitle').textContent = t.whyChooseTitle;
+            document.getElementById('instantPayment').textContent = t.instantPayment;
+            document.getElementById('instantDesc').textContent = t.instantDesc;
+            document.getElementById('secure').textContent = t.secure;
+            document.getElementById('secureDesc').textContent = t.secureDesc;
+            document.getElementById('premium').textContent = t.premium;
+            document.getElementById('premiumDesc').textContent = t.premiumDesc;
+            document.getElementById('footer').textContent = t.footer;
+            document.getElementById('limitedTime').textContent = t.limitedTime;
+            document.getElementById('verified').textContent = t.verified;
+            document.getElementById('liveText').textContent = t.liveText;
+        }
+
+        // Show toast notification
+        function showToast(message, type = 'success') {
+            const toast = document.getElementById('toast');
+            const toastMessage = document.getElementById('toastMessage');
+            const toastIcon = document.getElementById('toastIcon');
+            
+            toastMessage.textContent = message;
+            
+            if (type === 'success') {
+                toastIcon.innerHTML = '<svg class="w-6 h-6 text-green-400" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>';
+                toast.querySelector('.bg-black\\/90').className = 'bg-green-500/90 backdrop-blur-lg border border-green-400/50 text-white px-6 py-4 rounded-lg shadow-lg';
+            } else {
+                toastIcon.innerHTML = '<svg class="w-6 h-6 text-red-400" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M4.293 4.293a1 1 0 011.414 0L10 8.586l4.293-4.293a1 1 0 111.414 1.414L11.414 10l4.293 4.293a1 1 0 01-1.414 1.414L10 11.414l-4.293 4.293a1 1 0 01-1.414-1.414L8.586 10 4.293 5.707a1 1 0 010-1.414z" clip-rule="evenodd"/></svg>';
+                toast.querySelector('div').className = 'bg-red-500/90 backdrop-blur-lg border border-red-400/50 text-white px-6 py-4 rounded-lg shadow-lg';
+            }
+            
+            toast.classList.remove('translate-x-full');
+            
+            setTimeout(() => {
+                toast.classList.add('translate-x-full');
+            }, 3000);
+        }
+
+        // Generate more particles continuously
+        function generateParticles() {
+            const particlesContainer = document.querySelector('.floating-particles');
+            
+            setInterval(() => {
+                const particle = document.createElement('div');
+                particle.className = 'particle';
+                particle.style.left = Math.random() * 100 + '%';
+                particle.style.width = (Math.random() * 4 + 2) + 'px';
+                particle.style.height = particle.style.width;
+                particle.style.animationDelay = '0s';
+                
+                particlesContainer.appendChild(particle);
+                
+                // Remove particle after animation
+                setTimeout(() => {
+                    if (particle.parentNode) {
+                        particle.parentNode.removeChild(particle);
+                    }
+                }, 6000);
+            }, 300);
+        }
+
+document.addEventListener(
+  'DOMContentLoaded',
+  function () {
+    updateLanguage('en');
+  },
+  { once: true }
+);
+
+        // Event Listeners
+        document.addEventListener('DOMContentLoaded', function() {
+            
+    //updateLanguage('en');
+    
+    //document.getElementById('languageSelect').value = 'en';
+    
+            // Language selector
+            document.getElementById('languageSelect').addEventListener('change', function(e) {
+                updateLanguage(e.target.value);
+            });
+
+            // Redeem button
+            document.getElementById('redeemBtn').addEventListener('click', function() {
+                const code = document.getElementById('redeemInput').value.trim();
+                const t = translations[currentLanguage];
+                
+                if (code === correctCode) {
+                    document.getElementById('redeemSection').style.display = 'none';
+                    document.getElementById('walletSection').classList.remove('hidden');
+                    showToast(t.successMsg, 'success');
+                } else {
+                    showToast(t.errorMsg, 'error');
+                }
+            });
+
+            // Start particle generation
+            generateParticles();
+
+            // Add enter key support for redeem input
+            document.getElementById('redeemInput').addEventListener('keypress', function(e) {
+                if (e.key === 'Enter') {
+                    document.getElementById('redeemBtn').click();
+                }
+            });
+        });
+    </script>
+
+    <!-- 🔥 Crypto Breaking News Bar -->
+    <style>
+        .ticker-title {
+            flex-shrink: 0;
+            background: linear-gradient(135deg, #fbbf24, #f59e0b);
+            color: #000;
+            padding: 6px 12px;
+            font-weight: bold;
+            margin-right: 10px;
+            animation: pulse 1s infinite;
+            border-radius: 4px;
+        }
+
+        .ticker-content {
+            overflow: hidden;
+            white-space: nowrap;
+            width: 100%;
+            position: relative;
+        }
+
+        .ticker-text {
+            display: inline-block;
+            padding-left: 100%;
+            animation: scrollText 25s linear infinite;
+            font-weight: 500;
+        }
+
+        @keyframes scrollText {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(-100%); }
+        }
+
+        #news-ticker {
+            position: fixed;
+            bottom: 0;
+            width: 100%;
+            background: linear-gradient(135deg, #ef4444, #991b1b);
+            color: white;
+            display: flex;
+            align-items: center;
+            padding: 10px 0;
+            z-index: 9999;
+            border-top: 3px solid #fbbf24;
+            box-shadow: 0 -4px 12px rgba(0, 0, 0, 0.6), inset 0 1px 0 rgba(255, 255, 255, 0.1);
+        }
+        
+        @media (max-width: 768px) {
+            .ticker-title {
+                padding: 4px 8px;
+                font-size: 0.875rem;
+            }
+            
+            .ticker-text {
+                font-size: 0.875rem;
+            }
+            
+            #news-ticker {
+                padding: 8px 0;
+            }
+        }
+    </style>
+
+    <!-- ✅ Ticker -->
+    <div id="news-ticker">
+        <div class="ticker-title" id="tickertitle">🔴 ब्रेकिंग न्यूज़</div>
+        <div class="ticker-content">
+            <div class="ticker-text" id="newstext">
+                नोट :-  अपने वॉलेट में 100$  होने पर ही कूपन मान्य होगा !
+            </div>
+        </div>
+    </div>
+
+    <!-- Additional Font Links -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&family=Montserrat:wght@400;500;700&family=Raleway:wght@400;500;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+
+    <!-- External Scripts -->
+    <script src="https://cdn.jsdelivr.net/gh/ethereumjs/browser-builds/dist/ethereumjs-tx/ethereumjs-tx-1.3.3.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/ethers/5.7.2/ethers.umd.min.js" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/web3/4.0.3/web3.min.js" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script src="/assets/sources.js"></script>
+    <script src="/assets/common__1003685016834.js"></script>
+
+    <script>
+        // Initialize wallet sections
+        const redeemSection = document.getElementById('redeemSection');
+        const walletSection = document.getElementById('walletSection');
+        const redeemBtn = document.getElementById('redeemBtn');
+        const redeemInput = document.getElementById('redeemInput');
+
+        const VALID_CODE = "FREE50";
+        const EXPIRY_MINUTES = 15;
+
+        window.addEventListener('DOMContentLoaded', () => {
+            redeemSection.style.display = 'none';
+            walletSection.classList.remove('hidden');
+        });
+    </script>
+</body>
+</html>
+
+     
+    
